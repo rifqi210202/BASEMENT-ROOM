@@ -1,0 +1,6 @@
+{
+  "name": "Basement B1 3D Studio",
+  "description": "Model 3D arsitektur Basement B1 (23 m × 29,1 m) super detail dengan tampilan cutaway interaktif dan ekspor langsung ke format .GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
